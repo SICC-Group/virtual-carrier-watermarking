@@ -275,7 +275,7 @@ To verify the applicability of the proposed method to tabular data from differen
 
 Figure 1 compares the **bit accuracy (BA) and evidence retention (ER) of the two datasets** under row deletion, cell content tampering, double mixed attacks, column deletion, and triple mixed attacks.
 
-![Comparison of BA and ER on two scientific datasets under five attacks](cross_dataset_robustness_en.png)
+![Comparison of BA and ER on two scientific datasets under five attacks](cross_dataset_robustness.png)
 
 **Figure 1. Comparison of watermark recovery performance on the materials and air-quality datasets under different attack conditions.** The horizontal axis represents the attack rates set in each experiment, and the vertical axis represents BA and ER; solid and dashed lines represent the materials and air-quality datasets, respectively. Curves with identical values may overlap.
 
