@@ -11,7 +11,7 @@ The method constructs reproducible virtual binary carriers from cell content, ma
 | `code/watermark.py` | Watermarking algorithm implementation and command-line entry point |
 | `code/__init__.py` | Python package initialization file |
 | `code/requirements.txt` | Runtime dependencies |
-| `data/Nb-Si基合金高温压缩试验数据_.xlsx` | High-temperature compression test data for Nb-Si-based alloys |
+| `data/Nb-Si-Based_Alloy_High-Temperature_Compression_Test_Data.xlsx` | High-temperature compression test data for Nb-Si-based alloys |
 | `README.md` | Project overview and usage instructions |
 
 ## Environment and Installation
@@ -76,7 +76,7 @@ The original experiments use materials science data. **The newly added environme
 
 #### 1.1 Materials Dataset
 
-The original workbook (`Nb-Si基合金高温压缩试验数据_.xlsx`) contains **56,469 data records and 26 fields organized under a two-level header**. The experimental subset consists of **the first 2,000 data records in their original order (Excel rows 3–2002), retaining both header rows and all 26 fields**.
+The original workbook (`Nb-Si-Based_Alloy_High-Temperature_Compression_Test_Data.xlsx`) contains **56,469 data records and 26 fields organized under a two-level header**. The experimental subset consists of **the first 2,000 data records in their original order (Excel rows 3–2002), retaining both header rows and all 26 fields**.
 
 | Top-Level Category | Fields | Count |
 |---|---|---:|
@@ -90,7 +90,7 @@ The original workbook (`Nb-Si基合金高温压缩试验数据_.xlsx`) contains 
 
 #### 1.2 Air-Quality Dataset
 
-The second workbook (`空气质量监测数据_2013.03.01.xlsx`) contains **2,000 hourly records** from the Wanshouxigong monitoring station in Beijing, covering March 1, 2013, at 00:00 through May 23, 2013, at 07:00.
+The second workbook (`Air_Quality_Monitoring_Data_2013.03.01.xlsx`) contains **2,000 hourly records** from the Wanshouxigong monitoring station in Beijing, covering March 1, 2013, at 00:00 through May 23, 2013, at 07:00.
 
 Its data structure corresponds to the [Beijing Multi-Site Air Quality dataset](https://archive.ics.uci.edu/dataset/501/beijing+multi+site+air+quality+data) in the UCI Machine Learning Repository.
 
